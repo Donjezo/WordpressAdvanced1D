@@ -1,0 +1,1 @@
+console.log("DS Theme JavaScript loaded successfully!");
